@@ -21,6 +21,7 @@ This project uses credit card transaction data to build a fraud detection model.
 Using the assumed cost framework, the 0.1 threshold minimized estimated cost by catching more fraud cases, even though it created more false alerts.
 
 ## How to Run
+This project uses the Kaggle Credit Card Fraud Detection dataset. The raw dataset is not included in this repository because of file size.
 1. Clone this repository.
 2. Download the Kaggle Credit Card Fraud Detection dataset.
 3. Place `creditcard.csv` inside a folder named `data/`.
