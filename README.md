@@ -1,4 +1,30 @@
-This project simulates a fintech fraud risk analytics workflow. 
-Using credit card transaction data, I built supervised machine learning models to identify fraudulent transactions. 
-Because fraud represented less than 1% of all transactions, I focused on precision, recall, PR-AUC, and threshold tuning rather than accuracy. 
-The final analysis includes a business cost framework showing how different model thresholds affect false positives, missed fraud, and estimated financial loss.
+# Fraud Detection Risk Analytics Project
+
+## Overview
+This project uses credit card transaction data to build a fraud detection model. The goal is to identify fraudulent transactions while balancing fraud losses and false positive review costs.
+
+## Tools Used
+- Python
+- pandas
+- scikit-learn
+- matplotlib
+- Logistic Regression
+- Random Forest
+
+## Key Results
+- Fraud represented only 0.17% of transactions.
+- Random Forest achieved stronger PR-AUC than Logistic Regression.
+- Threshold tuning showed the tradeoff between catching fraud and creating false alerts.
+- A business cost framework was used to recommend a fraud threshold.
+
+## Business Recommendation
+Using the assumed cost framework, the 0.1 threshold minimized estimated cost by catching more fraud cases, even though it created more false alerts.
+
+## How to Run
+1. Clone this repository.
+2. Download the Kaggle Credit Card Fraud Detection dataset.
+3. Place `creditcard.csv` inside a folder named `data/`.
+4. Install the required packages using:
+
+```bash
+pip install -r requirements.txt
